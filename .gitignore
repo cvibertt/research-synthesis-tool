@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Build output
+target/
+*.class
+
+# Python venv (if anyone accidentally creates one here)
+venv/
+__pycache__/
+
+# Large generated data — do NOT commit these
+models/
+marker_out/
+uploads/
+
+# Session/working-directory state
+.pdf_workdir
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
